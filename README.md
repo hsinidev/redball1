@@ -1,18 +1,22 @@
 <div align="center">
-# 🚀 Redball1
-### *High-Performance Interactive Web Experience & Canvas Engine*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-HTML-f59e0b?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Redball1&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Redball1 Header Banner" />
+
+  <h1>🚀 Redball1</h1>
+  <p><em>High-Performance Interactive Web Experience & Canvas Engine</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-HTML-e34c26?style=for-the-badge" alt="Language: HTML" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-WebGL%20/%20HTML5%20Canvas-6366f1?style=for-the-badge" alt="Framework: WebGL / HTML5 Canvas" /></a>
+    <a href="https://github.com/hsinidev/redball1"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Redball1** delivers a fast, responsive, and cross-platform browser experience built with **HTML** and hardware-accelerated canvas rendering.
@@ -25,6 +29,7 @@
 - **Local Storage State**: Automatic session persistence and state restoration.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `HTML`
@@ -32,117 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# Redball1 - Play Online for Free
-
-## Overview
-Play Redball1 online for free. Unblocked and available on all devices. Experience the best Redball1 gameplay now!
-
-### Game Details & Guide
-Redball1: A High-Speed Game of Skill and Strategy
-
-
-
-
-
-What is it?
-
-
-
-Redball1 is a fast-paced, browser-based game that challenges players to control a ball as it bounces back and forth across the screen, trying to score points while navigating through obstacles.
-
-
-
-
-How to Play
-
-
-
-To play Redball1, simply navigate your mouse cursor over the starting point on the screen and click to control the ball. The ball will bounce off the edges of the screen, and you must time your movements carefully to avoid obstacles and score points.
-
-
-
-
-Controls
-
-
-
-The controls used in Redball1 are intuitive and easy to learn:
-
-
-
-
-Left-click or middle-click to control the ball's movement
-
-
-Right-click or middle-click to pause the game
-
-
-Spacebar to reset the ball's position
-
-
-
-
-
-
-Objective
-
-
-
-The objective of Redball1 is to score as many points as possible by bouncing the ball off obstacles and into goal.
-
-
-
-
-Tips and Tricks for Success
-
-
-
-To succeed in Redball1, keep an eye on your surroundings and plan your movements ahead. Use the speed of the ball to your advantage by controlling it as it bounces off walls and obstacles.
-
-
-
-
-Use the edges of the screen to control the ball's movement and avoid obstacles
-
-
-Time your jumps carefully to maximize scoring opportunities
-
-
-Practice makes perfect – keep trying until you get the hang of it!
-
-
-
-
-
-
-Why You Should Play It
-
-
-
-Redball1 is a fun and challenging game that's easy to play, making it perfect for players of all ages. Its fast-paced gameplay and simple controls make it ideal for short breaks or as a snack during long work hours.
-
-
-You can also compete with friends or other players online, adding an extra layer of excitement and competition to the game.
-
-## Technical Specifications
-- **Technology**: Flash (Emulated by Ruffle)
-- **Compatible Browsers**: Chrome, Firefox, Safari, Edge
-- **Architecture**: Client-side execution (HTML5/JavaScript)
-
-## About the Project
-This game is part of a curated collection of high-performance web games maintained by **HSINI MOHAMED**. The project focuses on providing unblocked, fast-loading, and responsive gaming experiences to users worldwide.
-
-**HSINI MOHAMED**
-- **Email**: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-- **Website**: [https://unlockedgames.io](https://unlockedgames.io)
-- **Portfolio**: [Explore more games](https://unlockedgames.io)
-
----
-© 2024 **HSINI MOHAMED**. All games are hosted and maintained for educational and entertainment purposes.
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
